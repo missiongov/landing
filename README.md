@@ -1,18 +1,15 @@
-# MissionGov — Static GitHub Pages site
+# MissionGov LLC static site
 
-This is a small, patriotic government-style static website for **MissionGov**, a disabled veteran owned business.
+Plain HTML, CSS and a small script. No build step. Served by GitHub Pages at https://missiongov.com.
 
 ## Files
-- `index.html` — main site
-- `styles.css` — styling
-- `assets/logo.png` — provided logo (already included)
-- `CNAME` — custom domain (missiongov.com)
+- `index.html` main page
+- `styles.css` styling
+- `script.js` mobile menu, scroll reveal, footer year
+- `favicon.svg` logo mark and favicon
+- `og-image.png` social sharing image
+- `assets/MissionGov_Capability_Statement.pdf` capability statement download
+- `CNAME` custom domain (missiongov.com), do not change
 
-## How to deploy to GitHub Pages
-1. Create a repository named `yourusername.github.io` (or use user/site configuration).
-2. Upload these files at the repository root (or build output for a framework).
-3. Commit and enable GitHub Pages in repository settings (branch: main, folder: /).
-4. Add the `CNAME` file with `missiongov.com` to connect your custom domain and set DNS records.
-
-## Notes
-- The contact form is static and uses a JS alert. Replace the `form` action with your preferred form handler (Formspree, Netlify Forms, or a server endpoint) to capture messages.
+## Deploy
+Publish from the default branch, root folder, in the repository's GitHub Pages settings.
